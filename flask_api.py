@@ -21,7 +21,7 @@ def after_request(response):
 
 # Configuration
 # MODEL_PATH = "./outputs/checkpoints/best_model3.pth"
-MODEL_PATH = "./outputs/epoch_checkpoints/epoch_32.pth"
+MODEL_PATH = "./outputs/epoch_checkpoints/epoch_36.pth"
 MODEL_NAME = "convnext_tiny"
 IMG_SIZE = 224
 THRESHOLD_DEFAULT = 0.75
